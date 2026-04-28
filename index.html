@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- TailwindCss-Link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome-Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container max-w-full min-h-screen">
+      <header
+        class="w-full h-screen bg-[url('./image/background.png')] bg-center bg-cover bg-no-repeat"
+      >
+        <nav class="flex items-center justify-evenly py-10">
+          <ul class="nav-links flex items-center gap-5 text-white">
+            <li>
+              <a href="#" class="text-red-600"> Home </a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-red-400"> Product </a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-red-400"> Pricing </a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-red-400"> About </a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-red-400"> Contact </a>
+            </li>
+            <li>
+              <img src="./image/logo.png" alt="" />
+            </li>
+          </ul>
+          <ul class="nav-brends flex text-white text-3xl gap-4">
+            <li>
+              <a href="#">
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-brands fa-square-facebook"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-brands fa-square-linkedin"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div class="hero flex flex-col items-center gap-8 text-white mt-30">
+          <h1 class="text-6xl text-center tracking-wider font-bold w-160">
+            The best products start with Figma
+          </h1>
+          <p class="text-center tracking-wide text-3xl w-200">
+            Most calendars are designed for teams. Slate is designed for
+            freelancers
+          </p>
+          <button
+            class="hero-button items-center w-46 h-12 rounded-full bg-cyan-500 active:scale-80 transition cursor-pointer"
+          >
+            Try For Free
+          </button>
+        </div>
+      </header>
+      <main>
+        <div
+          class="video-features flex items-center content-center flex-col gap-5 mt-50"
+        >
+          <h1 class="text-5xl text-slate-900 font-normal">Features</h1>
+          <p class="w-110 text-center text-2xl mb-20 text-slate-600">
+            Most calendars are designed for teams. Slate is designed for
+            freelancers
+          </p>
+          <div class="video-cards flex gap-20">
+            <div class="card1 flex flex-col items-center content-center gap-5">
+              <img src="./image/card-logo.png" alt="" />
+              <h1 class="font-bold text-xl text-slate-900 w-50 text-center">
+                OpenType features Variable fonts
+              </h1>
+              <p class="w-48 text-center font-normal text-gray-500">
+                Slate helps you see how many more days you need to work to reach
+                your financial goal.
+              </p>
+            </div>
+            <div class="card1 flex flex-col items-center content-center gap-5">
+              <img src="./image/card-draw.png" alt="" />
+              <h1 class="font-bold text-xl text-slate-900 w-50 text-center">
+                Design with real data
+              </h1>
+              <p class="w-48 text-center font-normal text-gray-500">
+                Slate helps you see how many more days you need to work to reach
+                your financial goal.
+              </p>
+            </div>
+            <div class="card1 flex flex-col items-center content-center gap-5">
+              <img src="./image/card-pen.png" alt="" />
+              <h1 class="font-bold text-xl text-slate-900 w-40 text-center">
+                Fastest way to take action
+              </h1>
+              <p class="w-48 text-center font-normal text-gray-500">
+                Slate helps you see how many more days you need to work to reach
+                your financial goal.
+              </p>
+            </div>
+          </div>
+          <div class="main-start-video">
+            <img src="./image/main-video.png" alt="" />
+          </div>
+        </div>
+        <div class="PC flex items-center justify-center gap-8 mt-50">
+          <div class="PC-content flex flex-col gap-10 content-center">
+            <h1 class="w-90 text-5xl tracking-wider">
+              Fastest way to organize
+            </h1>
+            <p class="w-140 text-3xl text-slate-600">
+              Most calendars are designed for teams. Slate is designed for
+              freelancers
+            </p>
+            <button
+              class="w-40 h-10 bg-blue-500 rounded-full text-white mt-10 active:scale-80 transition cursor-pointer"
+            >
+              Try For Free
+            </button>
+          </div>
+          <img src="./image/PC.png" alt="" />
+        </div>
+        <div
+          class="man-with-mail flex items-center justify-center gap-60 mt-50"
+        >
+          <img src="./image/man with mail .png" alt="" />
+          <div class="mail-content flex flex-col gap-5">
+            <h3 class="text-2xl tracking-wider font-bold text-slate-800">
+              At your fingertips
+            </h3>
+            <h1 class="w-100 text-5xl text-slate-900 tracking-wider">
+              Lightning fast prototyping
+            </h1>
+            <div>
+              <p class="text-xl tracking-wider font-bold text-slate-900">
+                Subscribe to our Newsletter
+              </p>
+              <p class="text-xl font-bolder text-gray-500">
+                Available exclusivery on Figmaland
+              </p>
+            </div>
+            <div class="email-input flex gap-3">
+              <input
+                type="email"
+                placeholder="Your Email"
+                class="w-72 flex items-center ps-5 shadow-xl rounded-full"
+              />
+              <button
+                class="w-44 h-14 flex items-center justify-center bg-blue-500 rounded-full text-white text-xl cursor-pointer transition-transform active:scale-90"
+              >
+                Subscribe
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="partners flex flex-col items-center gap-10 mt-50">
+          <h1 class="text-5xl tracking-wider font-normal text-slate-900">
+            Partners
+          </h1>
+          <p
+            class="text-3xl text-center font-normal tracking-wider text-gray-500 w-150"
+          >
+            Most calendars are designed for teams. Slate is designed for
+            freelancers
+          </p>
+          <div class="partners-brends">
+            <div class="cards1 flex">
+              <div
+                class="card1 flex flex-col items-center justify-center gap-5 border p-10"
+              >
+                <h3 class="text-gray-500 text-xl font-normal tracking-wide">
+                  Client Name
+                </h3>
+                <img src="./image/logos_google.png" alt="" />
+              </div>
+              <div
+                class="card1 flex flex-col items-center justify-center gap-5 border p-10"
+              >
+                <h3 class="text-gray-500 text-xl font-normal tracking-wide">
+                  Client Name
+                </h3>
+                <img src="./image/amazon_logo.png" alt="" />
+              </div>
+              <div
+                class="card1 flex flex-col items-center justify-center gap-5 border p-10"
+              >
+                <h3 class="text-gray-500 text-xl font-normal tracking-wide">
+                  Client Name
+                </h3>
+                <img src="./image/logo_microsoft.png" alt="" />
+              </div>
+              <div
+                class="card1 flex flex-col items-center justify-center gap-5 border p-10"
+              >
+                <h3 class="text-gray-500 text-xl font-normal tracking-wide">
+                  Client Name
+                </h3>
+                <img src="./image/logo_uber.png" alt="" />
+              </div>
+            </div>
+            <div class="cards2 flex">
+              <div
+                class="card1 flex flex-col items-center justify-center gap-5 border p-10"
+              >
+                <h3 class="text-gray-500 text-xl font-normal tracking-wide">
+                  Client Name
+                </h3>
+                <img src="./image/logo_dropbox.png" alt="" />
+              </div>
+              <div
+                class="card1 flex flex-col items-center justify-center gap-5 border p-10"
+              >
+                <h3 class="text-gray-500 text-xl font-normal tracking-wide">
+                  Client Name
+                </h3>
+                <img src="./image/logos_google.png" alt="" />
+              </div>
+              <div
+                class="card1 flex flex-col items-center justify-center gap-5 border p-10"
+              >
+                <h3 class="text-gray-500 text-xl font-normal tracking-wide">
+                  Client Name
+                </h3>
+                <img src="./image/logo_uber.png" alt="" />
+              </div>
+              <div
+                class="card1 flex flex-col items-center justify-center gap-5 border p-10"
+              >
+                <h3 class="text-gray-500 text-xl font-normal tracking-wide">
+                  Client Name
+                </h3>
+                <img src="./image/amazon_logo.png" alt="" />
+              </div>
+            </div>
+          </div>
+          <button
+            class="w-55 h-14 bg-blue-500 rounded-full flex justify-center items-center text-white font-bold text-xl tracking-wide cursor-pointer transition-transform active:scale-90"
+          >
+            Try For Free
+          </button>
+        </div>
+        <div
+          class="testimonials-ibm flex flex-col items-center justify-center mt-60 gap-20"
+        >
+          <h1 class="text-5xl font-normal tracking-wider text-slate-900">
+            Testimonials
+          </h1>
+          <img src="./image/ibm.png" alt="" />
+          <p
+            class="text-center text-2xl tracking-wider font-normal w-220 text-gray-500"
+          >
+            Most calendars are designed for teams. Slate is designed for
+            freelancers who want a simple way to plan their schedule.
+          </p>
+          <div class="avatar flex gap-2">
+            <img src="./image/avatar.png" alt="" />
+            <div class="avatar-content">
+              <h5 class="text-xl text-gray-500 font-normal tracking-wider">
+                Organize across
+              </h5>
+              <a
+                href="#"
+                class="text-xl text-slate-900 font-normal tracking-wider"
+              >
+                Ui designer
+              </a>
+            </div>
+          </div>
+          <button
+            class="w-64 h-16 bg-blue-500 rounded-full flex items-center justify-center cursor-pointer transition-transform active:scale-90 text-white font-bold text-xl tracking-wider"
+          >
+            More Testimonials
+          </button>
+        </div>
+        <div
+          class="pricing w-ful flex flex-col items-center justify-center gap-10 mt-50"
+          style="background-color: #252b42 !important"
+        >
+          <div class="pricing-content">
+            <h1
+              class="text-5xl text-white font-normal tracking-wider mt-30 text-center mb-10"
+            >
+              Pricing
+            </h1>
+            <p
+              class="text-white text-3xl font-normal tracking-wider text-center w-150"
+            >
+              Most calendars are designed for teams. Slate is designed for
+              freelancers
+            </p>
+          </div>
+          <div class="pricing-cards flex items-center gap-16 mb-15">
+            <div
+              class="prices1 w-80 h-142 bg-white flex flex-col items-center gap-5 mb-10 rounded-xl"
+            >
+              <div class="prices1-content">
+                <h3
+                  class="mt-10 text-slate-900 font-bold uppercase text-2xl tracking-wide text-center"
+                >
+                  FREE
+                </h3>
+                <h5 class="text-gray-500 text-xl text-center w-50">
+                  Organize across all apps by hand
+                </h5>
+              </div>
+              <div class="card-price flex items-center justify-center gap-3">
+                <h1 class="text-7xl font-bold text-slate-900">0</h1>
+                <h3 class="text-xl font-extrabold text-slate-900">
+                  $ <br />
+                  <span class="text-gray-500 font-normal text-xl">
+                    Per Month
+                  </span>
+                </h3>
+              </div>
+              <ul class="pricing-feature mt-3 flex flex-col gap-5">
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+              </ul>
+              <button
+                class="w-72 h-14 bg-blue-600 rounded-full flex justify-center items-center text-white font-normal text-xl cursor-pointer transition-transform active:scale-90 mt-3"
+              >
+                Order Now
+              </button>
+            </div>
+            <div
+              class="prices1 w-80 h-160 bg-blue-500 border border-white flex flex-col items-center gap-5 mb-10 rounded-xl"
+            >
+              <div class="prices1-content">
+                <h3
+                  class="mt-10 text-white font-bold uppercase text-2xl tracking-wide text-center"
+                >
+                  STANDARD
+                </h3>
+                <h5 class="text-white text-xl text-center w-50">
+                  Organize across all apps by hand
+                </h5>
+              </div>
+              <div class="card-price flex items-center justify-center gap-3">
+                <h1 class="text-7xl font-bold text-white">10</h1>
+                <h3 class="text-xl font-extrabold text-white">
+                  $ <br />
+                  <span class="text-white font-normal text-xl">
+                    Per Month
+                  </span>
+                </h3>
+              </div>
+              <ul class="pricing-feature mt-5 flex flex-col gap-5">
+                <li>
+                  <a href="#" class="font-normal tracking-wider text-white">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider text-white">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider text-white">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider text-white">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider text-white">
+                    Pricing Feature
+                  </a>
+                </li>
+              </ul>
+              <button
+                class="w-72 h-14 bg-white rounded-full flex justify-center items-center text-blue-500 font-normal text-xl cursor-pointer transition-transform active:scale-90 mt-6"
+              >
+                Order Now
+              </button>
+            </div>
+            <div
+              class="prices1 w-80 h-142 bg-white flex flex-col items-center gap-5 mb-10 rounded-xl"
+            >
+              <div class="prices1-content">
+                <h3
+                  class="mt-10 text-slate-900 font-bold uppercase text-2xl tracking-wide text-center"
+                >
+                  BUSINESS
+                </h3>
+                <h5 class="text-gray-500 text-xl text-center w-50">
+                  Organize across all apps by hand
+                </h5>
+              </div>
+              <div class="card-price flex items-center justify-center gap-3">
+                <h1 class="text-7xl font-bold text-slate-900">99</h1>
+                <h3 class="text-xl font-extrabold text-slate-900">
+                  $ <br />
+                  <span class="text-gray-500 font-normal text-xl">
+                    Per Month
+                  </span>
+                </h3>
+              </div>
+              <ul class="pricing-feature mt-3 flex flex-col gap-5">
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="font-normal tracking-wider">
+                    Pricing Feature
+                  </a>
+                </li>
+              </ul>
+              <button
+                class="w-72 h-14 bg-blue-600 rounded-full flex justify-center items-center text-white font-normal text-xl cursor-pointer transition-transform active:scale-90 mt-3"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="contacts mt-60 flex items-center justify-center flex-col gap-8"
+        >
+          <h1 class="text-5xl font-normal tracking-wider text-slate-900">
+            Contact Us
+          </h1>
+          <p
+            class="text-3xl font-normal tracking-wider text-center w-150 text-gray-500"
+          >
+            Most calendars are designed for teams. Slate is designed for
+            freelancers
+          </p>
+          <div class="location flex gap-30 mt-10">
+            <div class="location-content flex flex-col gap-7 p-8 shadow-xl">
+              <h1
+                class="font-bold text-slate-900 text-2xl tracking-wider text-center"
+              >
+                Contact Us
+              </h1>
+              <ul class="flex flex-col gap-8">
+                <li>
+                  <input
+                    class="w-80 h-14 bg-slate-100 ps-5 flex items-center rounded-full"
+                    type="text"
+                    placeholder="Your Name"
+                  />
+                </li>
+                <li>
+                  <input
+                    class="w-80 h-14 bg-slate-100 ps-5 flex items-center rounded-full"
+                    type="text"
+                    type="email"
+                    placeholder="Your Email"
+                  />
+                </li>
+                <li>
+                  <textarea
+                    class="bg-slate-100 ps-5 pt-5 flex items-center"
+                    type="text"
+                    cols="39"
+                    rows="7"
+                    id="comments"
+                    placeholder="Your Message"
+                  ></textarea>
+                </li>
+              </ul>
+              <button
+                class="w-40 h-14 bg-blue-500 rounded-full cursor-pointer transition-transform active:scale-90 mt-3 text-2xl text-white tracking-wider"
+              >
+                Send
+              </button>
+            </div>
+            <div class="map flex flex-col gap-11 items-center">
+              <div class="addres flex gap-8">
+                <div class="location flex flex-col items-center">
+                  <i
+                    class="fa-solid fa-location-dot text-blue-500 text-4xl"
+                  ></i>
+                  <h5 class="w-70 text-gray-500">
+                    6386 Spring St undefined Anchorage, Georgia 12473 United
+                    States
+                  </h5>
+                </div>
+                <div class="number flex flex-col items-center">
+                  <i class="fa-solid fa-mobile text-blue-500 text-4xl"></i>
+                  <h5 class="text-gray-500">(843) 555-0130</h5>
+                </div>
+                <div class="email flex flex-col items-center">
+                  <i class="fa-regular fa-envelope text-blue-500 text-4xl"></i>
+                  <h5 class="text-gray-500">willie.jennings@example.com</h5>
+                </div>
+              </div>
+              <img src="./image/map.png" alt="" />
+              <div class="apps flex w-full gap-4 justify-start">
+                <i class="fa-brands fa-twitter text-4xl text-blue-500"></i>
+                <i
+                  class="fa-brands fa-square-facebook text-4xl text-blue-500"
+                ></i>
+                <i class="fa-brands fa-linkedin text-4xl text-blue-500"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer class="mt-60 w-full h-150 pt-50" style="background-color: #252b42 !important;">
+        <div class="footer-content flex items-center justify-center gap-36">
+          <div class="pages flex flex-col gap-6 text-white">
+          <h1 class="font-bold text-2xl tracking-wider">Pages</h1>
+          <h3>Home</h3>
+          <h3>Product</h3>
+          <h3>Pricing</h3>
+          <h3>About</h3>
+          <h3>Contact</h3>
+        </div>
+        <div class="Tomothy flex flex-col gap-6 text-white">
+          <h1 class="font-bold text-2xl tracking-wider">Tomothy</h1>
+          <h3>Eleanor Edwards</h3>
+          <h3>Ted Robertson</h3>
+          <h3>Annette Russell</h3>
+          <h3>Jennie Mckinney</h3>
+          <h3>Gloria Richards</h3>
+        </div>
+        <div class="Jane-Black flex flex-col gap-6 text-white">
+          <h1 class="font-bold text-2xl tracking-wider">Jane Black</h1>
+          <h3>Philip Jones</h3>
+          <h3>Product</h3>
+          <h3>Colleen Russell</h3>
+          <h3>Marvin Hawkins</h3>
+          <h3>Bruce Simmmons</h3>
+        </div>
+        <div class="footer-locations flex flex-col gap-5">
+          <div class="footer-location flex items-center gap-3">
+            <i class="fa-solid fa-location-dot text-4xl text-white"></i>
+            <h3 class="text-white font-normal">7480 Mockingbird Hill undefined</h3>
+          </div>
+          <div class="footer-number flex items-center gap-3">
+            <i class="fa-solid fa-mobile-screen text-4xl text-white"></i>
+            <h3 class="text-white font-normal">(239) 555-0108</h3>
+          </div>
+          <div class="footer-apps text-white text-4xl mt-8">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-linkedin"></i>
+          </div>
+        </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
